@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-28",
+  "sent_at": "2026-12-27T17:23:05Z",
+  "event_name": "schedule",
+  "run_id": "52144429291",
+  "run_attempt": "1",
+  "sha": "1fea80c9a42f099d88695caa736a927d8205b07c",
+  "ref": "refs/heads/main",
+  "actor": "Talljack"
+}
